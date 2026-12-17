@@ -1,0 +1,2 @@
+# Comparison
+Compared the intro with the curated sequence and measured a single viewport stage at 1360×820 and 390×840. Brand and bottom controls stay aligned to the frame. The film's line tunnel, title and light flash are condensed to an immediate entry. Navigation and contact replace the gated opening. The technical product controls become an image selector and light switch. The reference was sampled at startup only. The added editorial sections follow the mechanic brief.

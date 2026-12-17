@@ -1,0 +1,12 @@
+{
+ "name":"Play Car",
+ "city":"Taubaté, SP",
+ "address":"Rua Luís Tuam, 225",
+ "district":"Jardim Julieta",
+ "hours":"Segunda a sexta, das 8h às 18h",
+ "phone":"(12) 97402-9427",
+ "chat":"https://wa.me/5512974029427?text=Ol%C3%A1%2C%20Play%20Car%21%20Gostaria%20de%20consultar%20um%20hor%C3%A1rio%20para%20meu%20carro.",
+ "maps":"https://www.google.com/maps/search/?api=1&query=Play+Car+Manuten%C3%A7%C3%A3o+Automotiva+Rua+Lu%C3%ADs+Tuam+225+Taubat%C3%A9&query_place_id=ChIJQwOT7d_4zJQRgwzTHhrKbqs",
+ "views":[["palco","Na oficina"],["motor","Sob o capô"],["elevador","No elevador"]],
+ "steps":[["Manutenção preventiva","Vai viajar ou chegou a hora da revisão? Informe a quilometragem e, se tiver, a data da última manutenção. A equipe orienta sobre os próximos passos."],["Avaliação mecânica","Notou um barulho, uma vibração ou uma luz no painel? Conte quando o sinal apareceu e em que situações se repete. Se puder, envie uma foto pelo WhatsApp."],["Reparos mecânicos","Se já sabe qual é o problema, descreva o que precisa ser reparado. Consulte a oficina sobre o atendimento para o seu modelo, o orçamento e a disponibilidade."]]
+}

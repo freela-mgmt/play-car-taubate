@@ -1,0 +1,1 @@
+module.exports={fontFamily:{display:['Syncopate','sans-serif'],mono:['Space Mono','monospace']},colors:{ink:'#0F172A',steel:'#1E293B',slate:'#334155',accent:'#DC2626',paper:'#F8FAFC',white:'#FFFFFF',line:'#E2E8F0',muted:'#475569'}}

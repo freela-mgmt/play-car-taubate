@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer components {
+ .action{@apply inline-flex min-h-14 items-center justify-center gap-6 rounded-full bg-accent px-7 text-sm font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-ink;}
+ .round{@apply grid h-12 w-12 place-items-center rounded-full border border-white/50 transition duration-300 hover:bg-white hover:text-ink;}
+ .eyebrow{@apply flex items-center gap-4 text-xs font-bold uppercase tracking-[.16em];}
+ .eyebrow:before{@apply block h-0.5 w-9 bg-accent;content:""}
+ .title{@apply font-display text-[clamp(1.7rem,4vw,4rem)] font-bold uppercase leading-[1.06] tracking-[-.065em];}
+ .shell{@apply mx-auto w-[90%] max-w-[1500px];}
+}
+html{scroll-behavior:smooth}
+body{font-family:'Space Mono',monospace;background:#F8FAFC;color:#0F172A}
+summary::-webkit-details-marker{display:none}
+:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes word{from{opacity:.35;transform:scale(.82)}to{opacity:1;transform:scale(1)}}
+.scene{animation:zoom 3.8s cubic-bezier(.16,1,.3,1) both}
+.word{animation:word 1.05s cubic-bezier(.16,1,.3,1) both}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important;transform:none!important}}
