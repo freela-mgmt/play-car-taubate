@@ -1,0 +1,4 @@
+:HL["/play-car-taubate/_next/static/css/22664071150e8c0d.css","style"]
+:HL["/play-car-taubate/media/font2.ttf","font",{"crossOrigin":"anonymous","type":"font/ttf"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"XvkY8szM08-0ZZXYh3r5r","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
